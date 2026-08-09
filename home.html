@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 演示中心</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand">演示中心</span>
+      <button class="btn-ghost" id="logout-btn" type="button">退出登录</button>
+    </div>
+  </header>
+
+  <main class="home-page">
+    <section class="hero">
+      <p class="hero-eyebrow">已登录</p>
+      <h1 class="hero-title">欢迎回来，<span id="display-name">demo</span></h1>
+      <p class="hero-subtitle">登录成功，你已进入演示中心首页。</p>
+    </section>
+
+    <section class="status-card" aria-label="登录状态">
+      <div class="status-row">
+        <span class="status-label">账号</span>
+        <span class="status-value" id="status-username">demo</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">登录状态</span>
+        <span class="status-value status-ok">已登录</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">登录时间</span>
+        <span class="status-value" id="status-time">-</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 - 演示中心</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="login-page">
+    <form class="login-card" id="login-form" novalidate>
+      <h1 class="login-title">欢迎回来</h1>
+      <p class="login-subtitle">使用演示账号登录后进入首页</p>
+
+      <div class="field">
+        <label for="username">账号</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          autocomplete="username"
+          placeholder="请输入账号"
+          autofocus
+        >
+      </div>
+
+      <div class="field">
+        <label for="password">密码</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          autocomplete="current-password"
+          placeholder="请输入密码"
+        >
+      </div>
+
+      <p class="form-error" id="form-error" role="alert" aria-live="polite" hidden></p>
+
+      <button class="btn-primary" type="submit" id="submit-btn">登录</button>
+
+      <p class="demo-hint">
+        演示账号 <code>demo</code>，密码 <code>12345</code>
+      </p>
+    </form>
+  </main>
+
+  <script src="assets/login.js"></script>
+</body>
+</html>
